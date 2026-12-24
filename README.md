@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.jpg" alt="Glimm, the cozy Minecraft launcher" width="100%">
+  <img src="images/banner.jpg" alt="Glimm, the cozy Minecraft launcher" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/HueFlix/glimm/raw/download/Glimm.zip"><img src="download.png" alt="Download for Windows" width="280"></a>
+  <a href="https://github.com/HueFlix/glimm/raw/download/Glimm.zip"><img src="images/download.png" alt="Download for Windows" width="280"></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@ Pick a modpack, press play, done. Glimm is a launcher **and** an in-game client 
 And behind every pack there is a little hand-made world. A spider that knits socks. A dragon that really wants to sleep. They follow your mouse, they react when you poke them, and somebody is hiding in each of them.
 
 <p align="center">
-  <img src="scenes.webp" alt="Six animated scenes: a knitting spider, a night visit, a hat factory for chicks, a sleeping dragon, counting sheep and fishing above the clouds" width="760">
+  <img src="images/scenes.webp" alt="Six animated scenes: a knitting spider, a night visit, a hat factory for chicks, a sleeping dragon, counting sheep and fishing above the clouds" width="760">
 </p>
 
 ## Why you might like it
@@ -45,7 +45,7 @@ Tell Glimm your target FPS. It tests settings on a fixed route and keeps the pre
 Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, automatic clips and a lot more. No cheats, and features that some servers forbid switch themselves off there.
 
 <p align="center">
-  <img src="ingame.jpg" alt="The Glimm menu in the game" width="760">
+  <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
 </p>
 
 The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 26.4. The launcher starts every other version too.
