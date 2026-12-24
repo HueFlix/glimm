@@ -48,7 +48,7 @@ Press **Right Shift** and move everything where you want it: keystrokes, armor, 
   <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
 </p>
 
-The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 26.4. The launcher starts every other version too.
+The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 1.8.9 and 26.4. The launcher starts every other version too.
 
 ## Getting started
 
