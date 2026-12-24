@@ -23,7 +23,7 @@ And behind every pack there is a little hand-made world. A spider that knits soc
 ## Why you might like it
 
 **🎮 Play in one click**
-Your CurseForge packs show up on their own. Glimm installs the right loader, sets everything up and starts the game through your normal Minecraft Launcher. Your login stays there.
+Your CurseForge packs show up on their own. Glimm installs the right loader, sets everything up and starts the game. Your normal Minecraft Launcher does that quietly in the background, so your login stays there.
 
 **🔎 Describe it, find it**
 *"Scary caves for two, but no zombies."* A small language model inside Glimm understands what you mean and sorts Modrinth and CurseForge by meaning. It runs on your PC only.
@@ -37,8 +37,8 @@ No more scrolling through a 4,000 line log. Glimm reads it for you, names the mo
 **🤝 Made for playing with friends**
 Hand your world to a friend when you go to bed and get it back tomorrow. Compare mods, share a pack with a short code, join a world without port forwarding. Encrypted, directly from PC to PC.
 
-**⚔️ Ready for PvP**
-Not in the mood for a modpack? Start plain Minecraft, or 1.8.9 with the Glimm client: keystrokes, CPS, hitboxes, zoom, combo counter and the old 1.7 animations. On Hypixel every game mode is two clicks away, and a Bed Wars counter keeps score.
+**⚔️ No modpack? Every version**
+The Minecraft tab starts any version, from the newest back to 1.0. On 26.4, 1.21.1, 1.20.1, 1.19.2 and 1.8.9 the Glimm overlay comes along, with your own worlds and servers. For PvP on 1.8.9 that means keystrokes, CPS, hitboxes, zoom, combo counter and the old 1.7 animations. On Hypixel every game mode is two clicks away, and a Bed Wars counter keeps score.
 
 **🎬 One moment, two views**
 Glimm keeps the last seconds and saves a clip when you get scared. Play with a friend and you both get one video with both screens, side by side and vertical for Shorts. Off until you both switch it on.
