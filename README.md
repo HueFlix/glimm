@@ -43,6 +43,9 @@ The Minecraft tab starts any version, from the newest back to 1.0. On 26.4, 1.21
 **🎬 One moment, two views**
 Glimm keeps the last seconds and saves a clip when you get scared. Play with a friend and you both get one video with both screens, side by side and vertical for Shorts. Off until you both switch it on.
 
+**🎛️ Profiles that follow you**
+One for Bed Wars, one for modpacks. A profile sets your Glimm settings, your key bindings or both, works in every Minecraft version, and can switch itself per version, pack or server.
+
 **🎥 Replay**
 Glimm records your rounds. Fly through them afterwards, slow time down to a tenth, look through anyone's eyes, or set a few camera points and export the ride as a video.
 
