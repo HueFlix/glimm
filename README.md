@@ -38,7 +38,7 @@ No more scrolling through a 4,000 line log. Glimm reads it for you, names the mo
 Hand your world to a friend when you go to bed and get it back tomorrow. Compare mods, share a pack with a short code, join a world without port forwarding. Encrypted, directly from PC to PC.
 
 **⚔️ Ready for PvP**
-Not in the mood for a modpack? Start plain Minecraft, or 1.8.9 with the Glimm client: keystrokes, CPS, hitboxes, zoom, combo counter and the old 1.7 animations.
+Not in the mood for a modpack? Start plain Minecraft, or 1.8.9 with the Glimm client: keystrokes, CPS, hitboxes, zoom, combo counter and the old 1.7 animations. On Hypixel every game mode is two clicks away, and a Bed Wars counter keeps score.
 
 **🎬 One moment, two views**
 Glimm keeps the last seconds and saves a clip when you get scared. Play with a friend and you both get one video with both screens, side by side and vertical for Shorts. Off until you both switch it on.
@@ -51,10 +51,14 @@ Tell Glimm your target FPS. It tests settings on a fixed route and keeps the pre
 
 ## In the game
 
-Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes, hats, wings and pets, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
+Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes, hats, wings and pets, 3D skins, item physics, motion blur, colour controls, menu blur, a now-playing display for Spotify and YouTube, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
 
 <p align="center">
   <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
+</p>
+
+<p align="center">
+  <img src="images/skins.jpg" alt="A player with a 3D skin, wings, a hat and a small sheep. Dropped items lie flat on the ground, a now-playing display and keystrokes are on screen" width="760">
 </p>
 
 The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 1.8.9 and 26.4. The launcher starts every other version too.
