@@ -1,3 +1,65 @@
-# Glimm
+<p align="center">
+  <img src="banner.jpg" alt="Glimm, the cozy Minecraft launcher" width="100%">
+</p>
 
-The page is being set up. Come back in a few hours.
+<p align="center">
+  <a href="https://github.com/HueFlix/glimm/raw/download/Glimm.zip"><img src="download.png" alt="Download for Windows" width="280"></a>
+</p>
+
+<p align="center">
+  Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; No ads, no account, no telemetry &nbsp;·&nbsp; Updates itself
+</p>
+
+---
+
+Pick a modpack, press play, done. Glimm is a launcher **and** an in-game client in one app. It finds the packs you already have, gets new ones from Modrinth and CurseForge, keeps your worlds safe and tells you in plain words what went wrong when a pack crashes.
+
+And behind every pack there is a little hand-made world. A spider that knits socks. A dragon that really wants to sleep. They follow your mouse, they react when you poke them, and somebody is hiding in each of them.
+
+<p align="center">
+  <img src="scenes.webp" alt="Six animated scenes: a knitting spider, a night visit, a hat factory for chicks, a sleeping dragon, counting sheep and fishing above the clouds" width="760">
+</p>
+
+## Why you might like it
+
+**🎮 Play in one click**
+Your CurseForge packs show up on their own. Glimm installs the right loader, sets everything up and starts the game through your normal Minecraft Launcher. Your login stays there.
+
+**🔎 Describe it, find it**
+*"Scary caves for two, but no zombies."* A small language model inside Glimm understands what you mean and sorts Modrinth and CurseForge by meaning. It runs on your PC only.
+
+**🛟 Hard to break**
+Every world is backed up before each start, and you get it back with one click. Mod updates that do not fit together are held back, and any update can be undone.
+
+**🩺 Crash doctor**
+No more scrolling through a 4,000 line log. Glimm reads it for you, names the mod that caused it and offers the fix as a button.
+
+**🤝 Made for playing with friends**
+Hand your world to a friend when you go to bed and get it back tomorrow. Compare mods, share a pack with a short code, join a world without port forwarding. Encrypted, directly from PC to PC.
+
+**⚡ Built for FPS**
+Tell Glimm your target FPS. It tests settings on a fixed route and keeps the prettiest ones that reach it. Upscaling included.
+
+## In the game
+
+Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, automatic clips and a lot more. No cheats, and features that some servers forbid switch themselves off there.
+
+<p align="center">
+  <img src="ingame.jpg" alt="The Glimm menu in the game" width="760">
+</p>
+
+The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 26.4. The launcher starts every other version too.
+
+## Getting started
+
+1. [Download Glimm](https://github.com/HueFlix/glimm/raw/download/Glimm.zip) and unzip it wherever you like.
+2. Open `Glimm.exe`. Windows warns you the first time because the app is new and not signed by a company: click **More info**, then **Run anyway**.
+3. Pick a pack and press play.
+
+You need Minecraft: Java Edition and the official Minecraft Launcher. From then on Glimm keeps itself up to date.
+
+> **Good to know:** the app itself speaks German for now.
+
+---
+
+<sub>Glimm is a private fan project. It is not an official Minecraft product and not approved by or associated with Mojang or Microsoft. This page holds the finished app; every update is cryptographically signed, and Glimm refuses anything that is not.</sub>
