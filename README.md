@@ -43,6 +43,9 @@ The Minecraft tab starts any version, from the newest back to 1.0. On 26.4, 1.21
 **🎬 One moment, two views**
 Glimm keeps the last seconds and saves a clip when you get scared. Play with a friend and you both get one video with both screens, side by side and vertical for Shorts. Off until you both switch it on.
 
+**🎥 Replay**
+Glimm records your rounds. Fly through them afterwards, slow time down to a tenth, look through anyone's eyes, or set a few camera points and export the ride as a video.
+
 **📱 Your phone as a second screen**
 Map, inventory, recipes, chat, waypoints and switches in your browser, on your own Wi-Fi.
 
@@ -51,7 +54,7 @@ Tell Glimm your target FPS. It tests settings on a fixed route and keeps the pre
 
 ## In the game
 
-Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes, hats, wings and pets, 3D skins, item physics, motion blur, colour controls, menu blur, a now-playing display for Spotify and YouTube, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
+Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes, hats, wings and pets, 3D skins, item physics, motion blur, colour controls, menu blur, a now-playing display for Spotify and YouTube, WorldEdit outlines, positional audio for Mumble, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
 
 <p align="center">
   <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
