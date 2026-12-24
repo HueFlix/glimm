@@ -77,7 +77,7 @@ The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 a
 
 You need Minecraft: Java Edition and the official Minecraft Launcher. From then on Glimm keeps itself up to date.
 
-> **Good to know:** the app itself speaks German for now.
+> **Good to know:** Glimm speaks English and German and follows your Windows language. Switch it any time in Options, Language.
 
 ---
 
