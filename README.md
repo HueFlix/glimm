@@ -57,14 +57,14 @@ Tell Glimm your target FPS. It tests settings on a fixed route and keeps the pre
 
 ## In the game
 
-Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes, hats, wings and pets, 3D skins, item physics, motion blur, colour controls, menu blur, a now-playing display for Spotify and YouTube, WorldEdit outlines, positional audio for Mumble, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
+Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes and more than 70 animated 3D hats, wings, companions and auras, 3D skins, item physics, motion blur, colour controls, menu blur, a now-playing display for Spotify and YouTube, WorldEdit outlines, positional audio for Mumble, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
 
 <p align="center">
   <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
 </p>
 
 <p align="center">
-  <img src="images/skins.jpg" alt="A player with a 3D skin, wings, a hat and a small sheep. Dropped items lie flat on the ground, a now-playing display and keystrokes are on screen" width="760">
+  <img src="images/wardrobe.jpg" alt="Four outfits in the game: dragon wings with a trail of fire, angel wings with a star constellation, a witch hat with swords and lightning, a santa hat with snow" width="100%">
 </p>
 
 The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 1.8.9 and 26.4. The launcher starts every other version too.
