@@ -42,7 +42,7 @@ Tell Glimm your target FPS. It tests settings on a fixed route and keeps the pre
 
 ## In the game
 
-Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, automatic clips and a lot more. No cheats, and features that some servers forbid switch themselves off there.
+Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, automatic clips, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
 
 <p align="center">
   <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
