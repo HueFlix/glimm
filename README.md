@@ -32,17 +32,26 @@ Your CurseForge packs show up on their own. Glimm installs the right loader, set
 Every world is backed up before each start, and you get it back with one click. Mod updates that do not fit together are held back, and any update can be undone.
 
 **🩺 Crash doctor**
-No more scrolling through a 4,000 line log. Glimm reads it for you, names the mod that caused it and offers the fix as a button.
+No more scrolling through a 4,000 line log. Glimm reads it for you, names the mod that caused it and offers the fix as a button. Still stuck? It starts the pack a few times on its own until it has found the culprit.
 
 **🤝 Made for playing with friends**
 Hand your world to a friend when you go to bed and get it back tomorrow. Compare mods, share a pack with a short code, join a world without port forwarding. Encrypted, directly from PC to PC.
+
+**⚔️ Ready for PvP**
+Not in the mood for a modpack? Start plain Minecraft, or 1.8.9 with the Glimm client: keystrokes, CPS, hitboxes, zoom, combo counter and the old 1.7 animations.
+
+**🎬 One moment, two views**
+Glimm keeps the last seconds and saves a clip when you get scared. Play with a friend and you both get one video with both screens, side by side and vertical for Shorts. Off until you both switch it on.
+
+**📱 Your phone as a second screen**
+Map, inventory, recipes, chat, waypoints and switches in your browser, on your own Wi-Fi.
 
 **⚡ Built for FPS**
 Tell Glimm your target FPS. It tests settings on a fixed route and keeps the prettiest ones that reach it. Upscaling included.
 
 ## In the game
 
-Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, automatic clips, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
+Press **Right Shift** and move everything where you want it: keystrokes, armor, effects, coordinates, minimap and world map, waypoints, zoom, freelook, crosshair, block outline, blueprints as holograms, photo mode, a wardrobe with your own capes, hats, wings and pets, an AI item search ("something to fly with") and a lot more. No cheats, and features that some servers forbid switch themselves off there.
 
 <p align="center">
   <img src="images/ingame.jpg" alt="The Glimm menu in the game" width="760">
