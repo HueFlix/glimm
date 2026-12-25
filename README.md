@@ -69,10 +69,6 @@ Press **Right Shift** and move everything where you want it: keystrokes, armor, 
 
 **Graphics, sorted the way you know it from OptiFine.** Sky, clouds, weather, leaves, every animation and eleven kinds of particles have their own switch, next to dynamic lights, edge smoothing that keeps textures crisp, sharpening and better grass. Four presets take you from Max FPS to Fancy in one click, with undo. It works together with Sodium.
 
-<p align="center">
-  <img src="images/graphics.jpg" alt="The graphics page with presets, dynamic lights, edge smoothing and sharpening" width="760">
-</p>
-
 The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 1.8.9 and 26.4. The launcher starts every other version too.
 
 ## Getting started
