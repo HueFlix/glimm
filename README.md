@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Fglimm-hueflix%2Fnutzer&query=%24.value&label=people%20using%20Glimm&color=ff8a3d&cacheSeconds=900" alt="Number of people using Glimm">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Fglimm-hueflix%2Fgesamt&query=%24.value&label=people%20using%20Glimm&color=ff8a3d&cacheSeconds=900" alt="Number of people using Glimm">
 </p>
 
 ---
@@ -57,7 +57,7 @@ Glimm records your rounds. Fly through them afterwards, slow time down to a tent
 Map, inventory, recipes, chat, waypoints and switches in your browser, on your own Wi-Fi.
 
 **⚡ Built for FPS**
-Tell Glimm your target FPS. It tests settings on a fixed route and keeps the prettiest ones that reach it. Upscaling included. On 1.8.9 Glimm also sends the world, the clouds and all text to your graphics card in batches and skips players, mobs and chests behind walls, without changing the picture.
+Tell Glimm your target FPS. It tests settings on a fixed route and keeps the prettiest ones that reach it. Upscaling included. On 1.8.9 Glimm also sends the world, the clouds and all text to your graphics card in batches and skips mobs and chests behind walls, without changing the picture.
 
 ## In the game
 
@@ -71,7 +71,7 @@ Press **Right Shift** and move everything where you want it: keystrokes, armor, 
   <img src="images/wardrobe.jpg" alt="Four outfits in the game: dragon wings with a trail of fire, angel wings with a star constellation, a witch hat with swords and lightning, a santa hat with snow" width="100%">
 </p>
 
-**Graphics, sorted the way you know it from OptiFine.** Sky, clouds, weather, leaves, every animation and eleven kinds of particles have their own switch, next to dynamic lights, edge smoothing that keeps textures crisp, sharpening and better grass. Four presets take you from Max FPS to Fancy in one click, with undo. It works together with Sodium.
+**Graphics, sorted the way you know it from OptiFine.** Sky, clouds, weather, leaves, every animation and eleven kinds of particles have their own switch, next to dynamic lights, edge smoothing that keeps textures crisp, sharpening and better grass. Four presets take you from Max FPS to Fancy in one click, with undo. See Far shows players and mobs all the way to your render distance, even when a modpack hides them after 64 blocks. It works together with Sodium.
 
 The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 1.8.9 and 26.4. The launcher starts every other version too.
 
