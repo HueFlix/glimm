@@ -7,7 +7,11 @@
 </p>
 
 <p align="center">
-  Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; No ads, no account, no telemetry &nbsp;·&nbsp; Updates itself
+  Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; No ads, no account &nbsp;·&nbsp; Updates itself
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Fglimm-hueflix%2Fnutzer&query=%24.value&label=people%20using%20Glimm&color=ff8a3d&cacheSeconds=900" alt="Number of people using Glimm">
 </p>
 
 ---
@@ -80,6 +84,8 @@ The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 a
 You need Minecraft: Java Edition and the official Minecraft Launcher. From then on Glimm keeps itself up to date.
 
 > **Good to know:** Glimm speaks English and German and follows your Windows language. Switch it any time in Options, Language.
+
+> **About the user count:** each PC adds +1 once, and +1 once a day, to a public counter at abacus.jasoncameron.dev. No name, no ID, nothing about your PC, packs or account. Turn it off in Options, Count users, and Glimm never contacts it.
 
 ---
 
