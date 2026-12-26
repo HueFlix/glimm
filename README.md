@@ -57,7 +57,7 @@ Glimm records your rounds. Fly through them afterwards, slow time down to a tent
 Map, inventory, recipes, chat, waypoints and switches in your browser, on your own Wi-Fi.
 
 **⚡ Built for FPS**
-Tell Glimm your target FPS. It tests settings on a fixed route and keeps the prettiest ones that reach it. Upscaling included.
+Tell Glimm your target FPS. It tests settings on a fixed route and keeps the prettiest ones that reach it. Upscaling included. On 1.8.9 Glimm also sends the world, the clouds and all text to your graphics card in batches and skips players, mobs and chests behind walls, without changing the picture.
 
 ## In the game
 
