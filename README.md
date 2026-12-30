@@ -71,6 +71,12 @@ Press **Right Shift** and move everything where you want it: keystrokes, armor, 
   <img src="images/wardrobe.jpg" alt="Four outfits in the game: dragon wings with a trail of fire, angel wings with a star constellation, a witch hat with swords and lightning, a santa hat with snow" width="100%">
 </p>
 
+Pick an aura and it infects whatever you open: vines crawl out of chests, barrels and furnaces, over the floor and up the walls, and pull back when you close them.
+
+<p align="center">
+  <img src="images/aura.jpg" alt="Four infected chests in the game: ice crystals, lava roots, glowing tentacles and a blooming vine" width="100%">
+</p>
+
 **Graphics, sorted the way you know it from OptiFine.** Sky, clouds, weather, leaves, every animation and eleven kinds of particles have their own switch, next to dynamic lights, edge smoothing that keeps textures crisp, sharpening and better grass. Four presets take you from Max FPS to Fancy in one click, with undo. See Far shows players and mobs all the way to your render distance, even when a modpack hides them after 64 blocks. It works together with Sodium.
 
 The in-game client works with **Forge, NeoForge and Fabric** on 1.19.2, 1.20.1 and 1.21.1, and with Fabric on 1.8.9 and 26.4. The launcher starts every other version too.
