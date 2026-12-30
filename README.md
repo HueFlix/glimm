@@ -27,7 +27,7 @@ And behind every pack there is a little hand-made world. A spider that knits soc
 ## Why you might like it
 
 **🎮 Play in one click**
-Your CurseForge packs show up on their own. Glimm installs the right loader, sets everything up and starts the game. Your normal Minecraft Launcher does that quietly in the background, so your login stays there.
+Your CurseForge packs show up on their own. Glimm installs the right loader, sets everything up and starts the game. Your normal Minecraft Launcher does that quietly in the background, so your login stays there. You can pick which launcher it uses: Microsoft Store, legacy or your own copy.
 
 **🔎 Describe it, find it**
 *"Scary caves for two, but no zombies."* A small language model inside Glimm understands what you mean and sorts Modrinth and CurseForge by meaning. It runs on your PC only.
